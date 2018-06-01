@@ -86,6 +86,12 @@ This function is useful for importing log and settings files into the ARF contai
     $ arfx --write-attr -f newfile.arf experiment_notes.txt
     experiment_notes.txt -> newfile.arf/user_experiment_notes.txt
 
+To read out the contents of the attribute
+
+    $ arfx --read-attr -f newfile.arf experiment_notes.txt
+
+Note that the attribute is given the prefix `user_` to help avoid collisions.
+
 ## Extract entries from ARF file
 
 All entries from a file
