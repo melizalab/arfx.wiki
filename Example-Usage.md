@@ -1,4 +1,4 @@
-The following example show basic usage of the arfx tool for moving data in and out of ARF files. 
+The following examples show basic usage of the arfx tool for moving data in and out of ARF files.
 
 ## Adding data to ARF files
 
@@ -54,7 +54,7 @@ Inspect specific entries
       experimenter : dmeliza
       protocol : soundbox
       amp : DMP5
-      /pcm : 558374 samples @ 48000/s, type ACOUSTIC (node pcm/0) 
+      /pcm : 558374 samples @ 48000/s, type ACOUSTIC (node pcm/0)
 
 ## Edit ARF metadata
 
@@ -68,7 +68,7 @@ Change the protocol to 'soundroom', clear the amp key, and and add a new key, te
       experimenter : dmeliza
       protocol : soundbox
       amp : DMP5
-      /pcm : 558374 samples @ 48000/s, type ACOUSTIC (node pcm/0) 
+      /pcm : 558374 samples @ 48000/s, type ACOUSTIC (node pcm/0)
     **********
     /mywave1
       timestamp : Thu Jun 10 18:01:19 2010
@@ -76,8 +76,15 @@ Change the protocol to 'soundroom', clear the amp key, and and add a new key, te
       experimenter : dmeliza
       protocol : soundroom
       testosterone : yes
-      /pcm : 558374 samples @ 48000/s, type ACOUSTIC (node pcm/0) 
+      /pcm : 558374 samples @ 48000/s, type ACOUSTIC (node pcm/0)
     ^^^^^^^^^^
+
+### Store text files in top-level attributes
+
+This function is useful for importing log and settings files into the ARF container.
+
+    $ arfx --write-attr -f newfile.arf experiment_notes.txt
+    experiment_notes.txt -> newfile.arf/user_experiment_notes.txt
 
 ## Extract entries from ARF file
 
